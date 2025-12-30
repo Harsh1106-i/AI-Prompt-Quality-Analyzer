@@ -1,0 +1,77 @@
+[
+    {
+        "prompt": "Explain machine learning",
+        "score": 0,
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"Explain machine learning\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 13:12:13"
+    },
+    {
+        "prompt": "Explain data handling",
+        "score": [
+            5,
+            [
+                "Prompt is too short or unclear.",
+                "No role specified (e.g., Act as a teacher).",
+                "No target audience or context mentioned.",
+                "No constraints like length or tone provided.",
+                "No output format specified (steps, bullets, etc.)."
+            ]
+        ],
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"Explain data handling\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 13:17:06"
+    },
+    {
+        "prompt": "Expalin addressing modes",
+        "score": [
+            5,
+            [
+                "Prompt is too short or unclear.",
+                "No role specified (e.g., Act as a teacher).",
+                "No target audience or context mentioned.",
+                "No constraints like length or tone provided.",
+                "No output format specified (steps, bullets, etc.)."
+            ]
+        ],
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"Expalin addressing modes\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 13:34:09"
+    },
+    {
+        "prompt": "",
+        "score": [
+            5,
+            [
+                "Prompt is too short or unclear.",
+                "No role specified (e.g., Act as a teacher).",
+                "No target audience or context mentioned.",
+                "No constraints like length or tone provided.",
+                "No output format specified (steps, bullets, etc.)."
+            ]
+        ],
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 13:34:52"
+    },
+    {
+        "prompt": "explain differential equations",
+        "score": 5,
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"explain differential equations\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 14:37:07"
+    },
+    {
+        "prompt": "explain seed funding, beginner level",
+        "score": 40,
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"explain seed funding, beginner level\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 14:42:31"
+    },
+    {
+        "prompt": "explain java language, beginner level in 200 words",
+        "score": 60,
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"explain java language, beginner level in 200 words\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 14:45:23"
+    },
+    {
+        "prompt": "expalin java language in 300 words",
+        "score": 40,
+        "improved_prompt": "\nAct as an expert professional.\n\nYour task is to: \"expalin java language in 300 words\"\n\nTarget audience: a beginner-level user\n\nConstraints:\n- Length: 300 words\n- Tone: clear and simple\n\nOutput Format:\n- Use headings\n- Use bullet points\n- Provide clear explanations\n",
+        "time": "2025-12-30 21:35:26"
+    }
+]
